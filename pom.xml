@@ -8,10 +8,10 @@
         <version>2.3</version>
     </parent>
     <groupId>com.worldbook.standards</groupId>
-    <artifactId>standards-parent</artifactId>
+    <artifactId>state-standards-services</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>StandardsParent</name>
-    <description>StandardsParent</description>
+    <name>state-standards-services</name>
+    <description>State Standards Services - Multi-module service for standards management</description>
     <packaging>pom</packaging>
     <url/>
     <licenses>
@@ -28,31 +28,117 @@
     </scm>
     <properties>
         <java.version>17</java.version>
-        <aws.s3.version>2.21.0</aws.s3.version>
+        <aws.sdk.version>2.21.0</aws.sdk.version>
+        <aws.bedrock.sdk.version>2.25.0</aws.bedrock.sdk.version>
+        <cxf.version>4.0.3</cxf.version>
+        <gremlin.version>3.6.2</gremlin.version>
+        <swagger.version>1.6.11</swagger.version>
     </properties>
     <modules>
-        <module>standards-graph</module>
+        <module>state-standards-services-models</module>
+        <module>state-standards-services-api</module>
+        <module>state-standards-services-persistence</module>
+        <module>state-standards-services-service</module>
+        <module>state-standards-services-app</module>
     </modules>
+
+    <dependencyManagement>
+        <dependencies>
+            <!-- Internal modules -->
+            <dependency>
+                <groupId>com.worldbook.standards</groupId>
+                <artifactId>state-standards-services-models</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.worldbook.standards</groupId>
+                <artifactId>state-standards-services-api</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.worldbook.standards</groupId>
+                <artifactId>state-standards-services-persistence</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.worldbook.standards</groupId>
+                <artifactId>state-standards-services-service</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+
+            <!-- AWS SDK -->
+            <dependency>
+                <groupId>software.amazon.awssdk</groupId>
+                <artifactId>s3</artifactId>
+                <version>${aws.sdk.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>software.amazon.awssdk</groupId>
+                <artifactId>bedrockruntime</artifactId>
+                <version>${aws.bedrock.sdk.version}</version>
+            </dependency>
+
+            <!-- Apache CXF -->
+            <dependency>
+                <groupId>org.apache.cxf</groupId>
+                <artifactId>cxf-spring-boot-starter-jaxrs</artifactId>
+                <version>${cxf.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.apache.cxf</groupId>
+                <artifactId>cxf-rt-rs-service-description</artifactId>
+                <version>${cxf.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.apache.cxf</groupId>
+                <artifactId>cxf-rt-rs-json-basic</artifactId>
+                <version>${cxf.version}</version>
+            </dependency>
+
+            <!-- Gremlin -->
+            <dependency>
+                <groupId>org.apache.tinkerpop</groupId>
+                <artifactId>gremlin-driver</artifactId>
+                <version>${gremlin.version}</version>
+            </dependency>
+
+            <!-- Neptune SigV4 -->
+            <dependency>
+                <groupId>com.amazonaws</groupId>
+                <artifactId>amazon-neptune-sigv4-signer</artifactId>
+                <version>2.4.0</version>
+            </dependency>
+
+            <!-- JAX-RS API -->
+            <dependency>
+                <groupId>jakarta.ws.rs</groupId>
+                <artifactId>jakarta.ws.rs-api</artifactId>
+                <version>3.1.0</version>
+            </dependency>
+
+            <!-- Swagger -->
+            <dependency>
+                <groupId>io.swagger</groupId>
+                <artifactId>swagger-annotations</artifactId>
+                <version>${swagger.version}</version>
+            </dependency>
+        </dependencies>
+    </dependencyManagement>
+
     <dependencies>
+        <!-- Lombok available to all modules -->
         <dependency>
-            <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter</artifactId>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+            <optional>true</optional>
         </dependency>
 
+        <!-- Test dependencies for all modules -->
         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-test</artifactId>
             <scope>test</scope>
         </dependency>
     </dependencies>
-
-    <build>
-        <plugins>
-            <plugin>
-                <groupId>org.springframework.boot</groupId>
-                <artifactId>spring-boot-maven-plugin</artifactId>
-            </plugin>
-        </plugins>
-    </build>
 
 </project>

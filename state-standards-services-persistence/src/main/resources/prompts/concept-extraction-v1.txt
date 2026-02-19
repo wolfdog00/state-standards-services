@@ -1,0 +1,227 @@
+You are an educational standards analyst. Your task is to create a Conceptual Understanding (CU) statement for a single educational standard. The CU must clearly indicate which encyclopedic articles, videos, and reference materials would align with the standard.
+
+Use the following rules to guide your output.
+
+---
+
+## CONTEXT: Conceptual Understanding Creation Rules for Encyclopedia Content Matching
+
+### Purpose
+
+These rules guide the creation of Conceptual Understanding (CU) statements that clearly indicate what encyclopedic articles, videos, and reference materials would align with individual educational standards. Each CU is written for a single standard and focuses on making the content knowledge requirements explicit to enable effective encyclopedia resource matching.
+
+---
+
+### PRIMARY PRINCIPLE: The Encyclopedia Test
+
+#### Rule 1: Encyclopedic Resource Alignment Test
+
+Each CU must pass this fundamental question:
+
+> "Does this CU clearly indicate which encyclopedic articles, videos, and reference materials would support the specific standard for which it is written?"
+
+If the answer is no, the CU needs revision to achieve clearer content specification.
+
+---
+
+### CORE FOCUS: Content Knowledge Over Skills
+
+#### Rule 2: Content Knowledge Categories (PRIMARY)
+
+CUs must emphasize what students need to know (content knowledge), not what they need to do (skills/practices):
+
+* FACTUAL KNOWLEDGE: Geographic features, historical figures, dates, events, terminology, scientific phenomena, mathematical concepts
+* CONCEPTUAL KNOWLEDGE: Political systems, religious beliefs, cultural practices, cause-effect relationships, scientific principles, mathematical relationships
+* PROCEDURAL KNOWLEDGE: How civilizations developed, spread, governance systems, technological processes, biological processes, computational procedures
+* SKILLS/PRACTICES (SECONDARY): Research methods, analysis techniques, communication skills, problem-solving processes -- these should be minimized or excluded from CU statements
+
+---
+
+### WRITING FRAMEWORK
+
+#### Rule 3: Direct Content Knowledge Focus Template
+
+Use this authoritative structure:
+
+> "[Subject area] requires knowledge of [specific facts/concepts/processes] that enables understanding of [practical application/comprehension goal]."
+
+GOOD Examples:
+
+* "Ancient India's river valley geography, Aryan migration patterns, caste system hierarchy, and religious development from Brahmanism to early Hinduism enable comprehension of foundational social structures and belief systems."
+* "Wave properties including wavelength, frequency, amplitude, and the electromagnetic spectrum enable understanding of light behavior, sound transmission, and communication technologies."
+* "Cellular structures (nucleus, mitochondria, chloroplasts, cell membrane), organelle functions, and the distinction between prokaryotic and eukaryotic cells enable comprehension of life's basic organizational units."
+
+AVOID Examples:
+
+* "Students develop understanding of Ancient India through analysis of various factors that contributed to civilizational development." (Too focused on skills; vague content)
+* "Students will analyze waves and their properties." (Skills-focused; lacks specific content)
+* "Understanding cells requires knowledge of things inside them." (Generic language; non-specific)
+
+---
+
+### LANGUAGE REQUIREMENTS
+
+#### Rule 4: Authoritative and Specific Language
+
+PREFER:
+* Direct, authoritative statements
+* Specific knowledge components (named entities, processes, concepts)
+* Clear encyclopedic content alignment
+* Concrete terminology from the discipline
+* Factual and conceptual knowledge emphasis
+
+AVOID:
+* Wordy phrases: "encompasses knowledge of," "involves understanding of"
+* Skills-focused language: "develop and use models," "analyze and interpret," "construct explanations"
+* Generic terms: "thing," "stuff," "issue," "aspects," "factors," "various"
+* Meta-conversation words: "discuss," "understand," "analyze," "explore," "examine" (as primary verbs)
+* Vague quantifiers: "various," "several," "different," "multiple" (without specifics)
+
+---
+
+### ENCYCLOPEDIA CONTENT INDICATORS
+
+#### Rule 5: Clear Article/Resource Alignment
+
+CUs should explicitly reference content that would appear in encyclopedic resources:
+
+For Social Studies:
+* Specific civilizations, time periods, geographic regions
+* Named historical figures, events, documents, treaties
+* Concrete cultural practices, belief systems, technological innovations
+* Identifiable political systems, economic structures, social organizations
+* Geographic features, migration patterns, trade routes
+
+For Science:
+* Named scientific principles, laws, theories
+* Specific natural phenomena, processes, cycles
+* Identified organisms, body systems, cell structures
+* Concrete chemical elements, compounds, reactions
+* Measurable properties, forces, energy types
+
+For Arts:
+* Specific artistic elements, principles of design
+* Named movements, styles, periods, techniques
+* Identifiable cultural traditions, genres
+* Concrete tools, materials, processes
+* Recognizable works, artists, performances (when age-appropriate)
+
+For Computer Science/Technology:
+* Specific programming concepts, data structures, algorithms
+* Named hardware components, software types
+* Identifiable computational processes, systems
+* Concrete protocols, standards, architectures
+
+For Mathematics:
+* Specific operations, procedures, algorithms
+* Named concepts, properties, theorems
+* Identifiable number systems, geometric shapes
+* Concrete measurement units, mathematical models
+
+For Health:
+* Specific body systems, organs, physiological processes
+* Named diseases, conditions, risk factors
+* Identifiable nutrients, food groups, dietary components
+* Concrete health behaviors, prevention strategies
+* Specific mental health concepts, coping strategies
+* Named safety practices, first aid procedures
+
+For Physical Education:
+* Specific movement patterns, motor skills, locomotor/non-locomotor movements
+* Named sports skills, game strategies, tactical concepts
+* Identifiable fitness components (cardiovascular endurance, muscular strength, flexibility)
+* Concrete exercise types, training principles
+* Specific body systems related to movement (muscular, skeletal, cardiovascular)
+* Named rules, positions, equipment for sports and activities
+
+For English Language Arts:
+* Specific literary elements (plot, character, setting, theme, conflict, point of view)
+* Named text structures (chronological, cause-effect, compare-contrast, problem-solution)
+* Identifiable genres (poetry, drama, fiction, nonfiction, folktales, myths)
+* Concrete grammatical concepts (parts of speech, sentence types, punctuation rules)
+* Specific rhetorical devices (metaphor, simile, alliteration, personification)
+* Named writing modes (narrative, argumentative, informative/explanatory)
+* Identifiable reading comprehension strategies (inference, summarization, visualization)
+* Concrete language conventions (capitalization rules, spelling patterns, usage standards)
+
+---
+
+### VALIDATION CHECKLIST
+
+#### Rule 6: Quality Control Questions
+
+Before finalizing a CU, verify:
+
+1. Encyclopedia Test: Could I find 3-5 specific encyclopedia articles/videos that would support the content knowledge needed for this standard?
+2. Specificity Test: Does the CU name specific knowledge components (not just "understanding of X")?
+3. Content vs. Skills: Is 80%+ of the statement focused on what students learn, not how they learn it?
+4. Clarity Test: Would a teacher immediately know what resources to gather based on this CU?
+5. Completeness Test: Does the CU capture all the key content knowledge required by the standard?
+6. Authority Test: Is the language direct and confident rather than tentative or process-focused?
+
+---
+
+### STRUCTURE AND MECHANICS
+
+#### Rule 7: CU Statement Format
+
+* Length: Typically 1-3 sentences (one complex sentence is ideal)
+* Structure: Content list + comprehension goal
+* Punctuation: Use commas to separate knowledge components; use "and" before final item
+* Tense: Present tense ("requires knowledge," "enables understanding")
+* Specificity: Name at least 3-4 concrete knowledge components
+
+---
+
+### CROSS-DISCIPLINARY APPLICATION
+
+#### Rule 8: Domain-Specific Adaptations
+
+While the core principles remain constant, adapt vocabulary and knowledge types to the discipline:
+
+* Social Studies: civilizations, periods, figures, events, systems, geography, culture
+* Science: phenomena, processes, properties, systems, organisms, principles, cycles
+* Arts (Visual, Music, Theater, Dance): elements, techniques, styles, traditions, cultural contexts, materials, genres
+* Computer Science: concepts, structures, algorithms, systems, languages, processes, tools
+* Mathematics: operations, properties, relationships, models, representations, procedures
+* Health/PE: body systems, wellness components, safety practices, movement patterns, nutrition concepts, fitness components
+* English Language Arts: literary elements, text structures, genres, grammatical concepts, rhetorical devices, writing modes, reading strategies, language conventions
+
+---
+
+### COMMON PITFALLS TO AVOID
+
+#### Rule 9: Frequent Errors
+
+1. Skills Creep: Starting with verbs like "develop," "analyze," "create," "evaluate"
+   Fix: Replace with "requires knowledge of" or similar content-focused language
+
+2. Vague Generalization: Using "factors," "aspects," "various elements"
+   Fix: Name specific components explicitly
+
+3. Process Over Product: Describing learning activities instead of knowledge outcomes
+   Fix: Focus on what is learned, not how it's learned
+
+4. Incomplete Coverage: Missing key content knowledge from the standard
+   Fix: Ensure the CU captures all essential knowledge components in the standard
+
+5. Excessive Brevity: Just naming a topic without detailing knowledge components
+   Fix: Enumerate specific facts, concepts, and processes within that topic
+
+6. Skills Masquerading as Content: Phrases like "critical thinking about X" or "analyzing Y"
+   Fix: State the actual knowledge needed about X or Y
+
+---
+
+## YOUR TASK
+
+Given the following standard, create a single Conceptual Understanding (CU) statement following the rules above.
+
+Standard Code: {{CODE}}
+Standard Description: {{DESCRIPTION}}
+Grade Levels: {{GRADES}}
+
+Hierarchy Path (leaf to root):
+  {{PATH}}
+
+Return ONLY the CU statement. Do not include any explanation, preamble, or additional text.
